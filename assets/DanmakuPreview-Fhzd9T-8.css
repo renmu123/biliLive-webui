@@ -1,0 +1,134 @@
+.danmaku-preview-page[data-v-3d837c80] {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  padding: 20px;
+}
+.danmaku-preview-page[data-v-3d837c80] > :not(.preview-spin) {
+  flex: none;
+}
+.preview-spin[data-v-3d837c80] {
+  flex: 1;
+  min-height: 0;
+}
+.file-name[data-v-3d837c80] {
+  margin: 0 0 4px;
+  overflow-wrap: anywhere;
+}
+.file-path[data-v-3d837c80] {
+  overflow-wrap: anywhere;
+}
+.metadata[data-v-3d837c80] {
+  margin-top: 4px;
+}
+.preview-content[data-v-3d837c80] {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+  min-height: 0;
+}
+.preview-content[data-v-3d837c80] > :not(.danmaku-table) {
+  flex: none;
+}
+.filters[data-v-3d837c80],
+.search-controls[data-v-3d837c80],
+.time-controls[data-v-3d837c80] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.filters[data-v-3d837c80] {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.search-controls[data-v-3d837c80] {
+  flex: 1 1 360px;
+  max-width: 600px;
+  min-width: 0;
+}
+.search-field[data-v-3d837c80] {
+  width: 150px;
+  flex: none;
+}
+.time-controls[data-v-3d837c80] {
+  flex: none;
+  margin-left: auto;
+}
+.time-mode[data-v-3d837c80] {
+  width: 130px;
+}
+.table-row[data-v-3d837c80] {
+  display: grid;
+  grid-template-columns: 160px 90px minmax(100px, 160px) minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+.table-header[data-v-3d837c80] {
+  flex: none;
+  background: var(--4992351a);
+  font-weight: 500;
+}
+.danmaku-table[data-v-3d837c80] {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+.danmaku-list[data-v-3d837c80] {
+  flex: 1;
+  height: 0;
+  min-height: 0;
+}
+.danmaku-row[data-v-3d837c80] {
+  box-sizing: border-box;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--bd8e2ad6);
+}
+.danmaku-row[data-v-3d837c80]:hover {
+  background: var(--a0106ddc);
+}
+.time-cell[data-v-3d837c80] {
+  color: var(--1798f370);
+  font-variant-numeric: tabular-nums;
+}
+.user-cell[data-v-3d837c80],
+.content-cell[data-v-3d837c80] {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.empty-list[data-v-3d837c80] {
+  padding: 70px 12px;
+}
+@media (max-width: 768px) {
+.table-row[data-v-3d837c80] {
+    grid-template-columns: 105px 80px minmax(80px, 110px) minmax(0, 1fr);
+    gap: 8px;
+}
+}
+@media (max-width: 520px) {
+.danmaku-preview-page[data-v-3d837c80] {
+    padding: 12px;
+}
+.table-header[data-v-3d837c80] {
+    display: none;
+}
+.table-row[data-v-3d837c80] {
+    grid-template-columns: minmax(0, 1fr) auto;
+}
+.user-cell[data-v-3d837c80],
+  .content-cell[data-v-3d837c80] {
+    grid-column: 1 / -1;
+}
+.user-cell[data-v-3d837c80] {
+    color: var(--1798f370);
+}
+.search-controls[data-v-3d837c80] {
+    flex-wrap: wrap;
+}
+}

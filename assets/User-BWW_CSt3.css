@@ -1,0 +1,98 @@
+.footer[data-v-b6f79ee6] {
+  text-align: right;
+}
+.footer .btn + .btn[data-v-b6f79ee6] {
+  margin-left: 10px;
+}
+
+.content[data-v-cdd1eacd] {
+  text-align: center;
+}
+.footer[data-v-cdd1eacd] {
+  text-align: right;
+}
+.login-btns[data-v-1d8952cf] {
+  display: inline-flex;
+  gap: 10px;
+}
+.container[data-v-1d8952cf] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+.container .card[data-v-1d8952cf] {
+  padding: 10px;
+  width: 100px;
+  border-radius: 10px;
+  background-color: var(--bg-card);
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--border-primary);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.container .card .face[data-v-1d8952cf] {
+  width: 80%;
+}
+.container .card .menu[data-v-1d8952cf] {
+  position: absolute;
+  bottom: 0px;
+  right: 5px;
+  color: var(--text-secondary);
+}
+.container .card.active[data-v-1d8952cf]::before {
+  content: "正在使用";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
+  background-color: var(--bg-modal);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+.container .card.active .menu[data-v-1d8952cf] {
+  color: #eee;
+}
+.section[data-v-1d8952cf] {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.section[data-v-1d8952cf]:hover {
+  background-color: var(--bg-hover);
+}
+.section.section-danger[data-v-1d8952cf] {
+  color: var(--color-danger-text);
+}
+.expires[data-v-1d8952cf] {
+  z-index: 1000;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: var(--color-success);
+  color: var(--text-inverse);
+  padding: 4px 6px;
+  border-radius: 0 10px 0 10px;
+  font-size: 10px;
+}
+.expires.expired[data-v-1d8952cf] {
+  background: var(--color-danger-text);
+}
+.username[data-v-1d8952cf] {
+  color: var(--text-primary);
+}
+.face-placeholder[data-v-1d8952cf] {
+  width: 80%;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+}
